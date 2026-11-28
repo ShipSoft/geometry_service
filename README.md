@@ -195,15 +195,17 @@ components, and Geant4 for `G4`, but only when they are requested.
 
 0.7.0 splits the library into the three targets above and drops the
 dependency on `SHiPGeometry`. Request the components you use in
-`find_package` and link their targets.
+`find_package` and link their targets. The Geant4 calls below go through a
+view you keep, `auto g4 = Geant4Geometry::of(svc);`: a temporary view is
+released at the end of the statement, and a fresh one has not converted yet.
 
 | 0.6 | 0.7 |
 |---|---|
 | `GeometryService::fromSource()` | `geometryServiceFromWorld(SHiP::geometry::DetectorBuilder{}.build())` |
 | `GeometryService::fromWorld(world)` | `geometryServiceFromWorld(world)` (`GeoModel.h`) |
 | `svc->geoModelWorld()` | `geoModelWorld(*svc)`, which returns a `PVConstLink` |
-| `svc->geant4WorldLogical()` | `Geant4Geometry::of(svc)->worldLogical()` |
-| `svc->getLogicalVolume(name)` | `Geant4Geometry::of(svc)->logicalVolume(name)` |
+| `svc->geant4WorldLogical()` | `g4->worldLogical()` |
+| `svc->getLogicalVolume(name)` | `g4->logicalVolume(name)` |
 | `IGeometryService` | `GeometryService`, plus `Geant4Geometry` for Geant4 |
 | `SHiP::GeometryService` linking Geant4 | `SHiP::GeometryServiceG4` |
 
