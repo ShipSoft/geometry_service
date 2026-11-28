@@ -159,7 +159,7 @@ sed -i 's#"$PREK" hook-impl#pixi run -e lint prek hook-impl#' "$hooks/commit-msg
 # file:// channel, for downstream dev environments that need the split. The
 # [package] section above builds one package with everything.
 [feature.package.dependencies]
-rattler-build = ">=0.35"
+rattler-build = ">=0.81"
 
 [feature.package.tasks]
 build-local-channel = "rattler-build build --recipe recipe/recipe.yaml --output-dir ../ship-local-channel --channel https://prefix.dev/ship-experiment/stable --channel conda-forge"
