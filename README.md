@@ -52,7 +52,7 @@ For manual builds you'll need:
 
 - CMake 3.24+
 - C++23 compiler
-- `SHiPGeometry` installed (from `geometry/` repository)
+- `SHiPGeometry` installed (from the [`ShipSoft/Timber`](https://github.com/ShipSoft/Timber) repository)
 - GeoModel 6.30+ (GeoModelCore, GeoModelIO, GeoModelG4)
 - Geant4 11.x
 
