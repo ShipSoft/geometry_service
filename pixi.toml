@@ -14,7 +14,7 @@ requires-pixi = ">=0.68"
 # Mirrors ship-conda-recipes/recipes/shipgeometryservice (the release recipe);
 # keep the version and the host dependencies in lockstep with it. To
 # co-develop the geometry itself, point shipgeometry below at a sibling
-# checkout: `shipgeometry = { path = "../geometry" }`.
+# checkout: `shipgeometry = { path = "../timber" }`.
 [package]
 name = "shipgeometryservice"
 version = "0.6.0"
@@ -170,7 +170,7 @@ sed -i 's#"$PREK" hook-impl#pixi run -e lint prek hook-impl#' "$hooks/commit-msg
 # site) for the full workflow.
 #
 # [feature.dev.dependencies]
-# shipgeometry = { path = "../geometry" }
+# shipgeometry = { path = "../timber" }
 
 [environments]
 default = { solve-group = "default" }
