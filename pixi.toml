@@ -58,7 +58,7 @@ geomodel = ">=6.30"
 # The build is pinned to noqt because nothing here uses the Qt viewer, and the
 # solver otherwise prefers the qt build (noqt carries a track_feature) and pulls
 # in all of Qt.
-geant4 = { version = "11.4.3.*", build = "noqt*" }
+geant4 = { version = "11.5.0.*", build = "noqt*" }
 # Required by GeoModelTools' CMake config (find_dependency via SHiPGeometry);
 # not declared as a run dependency by the shipgeometry package itself.
 nlohmann_json = "*"
