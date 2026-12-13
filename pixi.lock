@@ -43,14 +43,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/eigen-abi-devel-5.0.1.100-h2fbfb1f_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/expat-2.11.0-hd2095e1_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fmt-12.1.0-h76c4fd7_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.14.3-ha770c72_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/gcc-15.3.0-hc6a0c74_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/gcc_impl_linux-64-15.3.0-h6ad849d_7.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-11.4.3-noqt_56201ed_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-qt-mutex-11.4.3-noqt_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-11.5.0-noqt_b34af3c_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-qt-mutex-11.5.0-noqt_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-core-6.33.0-h36a9998_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-fullsimlight-6.33.0-ha846704_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-g4-6.33.0-h3894e2d_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-fullsimlight-6.33.0-hf5d2c06_3.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-g4-6.33.0-he0857f0_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-tools-6.33.0-h3894e2d_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/git-2.56.1-pl5440hd619e0c_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/gxx-15.3.0-hc6a0c74_7.conda
@@ -68,8 +68,8 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libedit-3.1.20260512-pl5321h373387f_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.14.3-ha770c72_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.14.3-h5e6c136_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
@@ -126,14 +126,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/compiler-rt_linux-64-23.1.6-ha770c72_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-abla-3.3-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-channeling-2.0.0-hd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-8.8.0-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-9.0.0-hc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ensdfstate-3.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-incl-1.3.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ndl-4.7.1-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-particlexs-4.2.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-photonevaporation-6.1.2-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-pii-1.3-hd8ed1ab_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.2-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.4-hc364b38_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-realsurface-2.2-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-saiddata-2.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geomodel-6.33.0-hc364b38_1.conda
@@ -169,14 +169,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/eigen-abi-devel-5.0.1.100-h1afb6ea_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/expat-2.11.0-h4154aff_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/fmt-12.1.0-h166da81_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.14.3-h8af1aa0_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.15.0-h8af1aa0_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc-15.3.0-hfdd745d_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-15.3.0-h543efd9_7.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-11.4.3-noqt_de28336_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-qt-mutex-11.4.3-noqt_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-11.5.0-noqt_b7593c8_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-qt-mutex-11.5.0-noqt_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-core-6.33.0-h7661776_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-fullsimlight-6.33.0-h853b6e0_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-g4-6.33.0-hb0f4c66_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-fullsimlight-6.33.0-ha99e919_3.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-g4-6.33.0-hdc48dda_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-tools-6.33.0-hb0f4c66_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/git-2.56.1-pl5440he8b3b7f_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gxx-15.3.0-hfdd745d_7.conda
@@ -194,8 +194,8 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libedit-3.1.20260512-pl5321hc48eb74_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libev-4.33-h80f16a2_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libexpat-2.11.0-h4154aff_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype-2.14.3-h8af1aa0_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype6-2.14.3-h9cc7050_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype-2.15.0-h8af1aa0_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype6-2.15.0-h9cc7050_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgfortran-16.2.0-he9431aa_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgfortran5-16.2.0-hc864f27_7.conda
@@ -252,14 +252,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/compiler-rt_linux-aarch64-23.1.6-h8af1aa0_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-abla-3.3-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-channeling-2.0.0-hd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-8.8.0-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-9.0.0-hc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ensdfstate-3.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-incl-1.3.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ndl-4.7.1-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-particlexs-4.2.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-photonevaporation-6.1.2-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-pii-1.3-hd8ed1ab_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.2-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.4-hc364b38_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-realsurface-2.2-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-saiddata-2.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geomodel-6.33.0-hc364b38_1.conda
@@ -305,14 +305,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/eigen-abi-devel-5.0.1.100-h2fbfb1f_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/expat-2.11.0-hd2095e1_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/fmt-12.1.0-h76c4fd7_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.14.3-ha770c72_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/gcc-15.3.0-hc6a0c74_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/gcc_impl_linux-64-15.3.0-h6ad849d_7.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-11.4.3-noqt_56201ed_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-qt-mutex-11.4.3-noqt_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-11.5.0-noqt_b34af3c_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-qt-mutex-11.5.0-noqt_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-core-6.33.0-h36a9998_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-fullsimlight-6.33.0-ha846704_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-g4-6.33.0-h3894e2d_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-fullsimlight-6.33.0-hf5d2c06_3.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-g4-6.33.0-he0857f0_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-tools-6.33.0-h3894e2d_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/git-2.56.1-pl5440hd619e0c_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/gxx-15.3.0-hc6a0c74_7.conda
@@ -331,8 +331,8 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libev-4.33-h280c20c_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libexpat-2.11.0-hd2095e1_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.14.3-ha770c72_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.14.3-h5e6c136_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
@@ -415,14 +415,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/docopt-0.6.2-pyhd8ed1ab_2.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-abla-3.3-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-channeling-2.0.0-hd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-8.8.0-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-9.0.0-hc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ensdfstate-3.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-incl-1.3.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ndl-4.7.1-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-particlexs-4.2.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-photonevaporation-6.1.2-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-pii-1.3-hd8ed1ab_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.2-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.4-hc364b38_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-realsurface-2.2-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-saiddata-2.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geomodel-6.33.0-hc364b38_1.conda
@@ -487,14 +487,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/eigen-abi-devel-5.0.1.100-h1afb6ea_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/expat-2.11.0-h4154aff_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/fmt-12.1.0-h166da81_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.14.3-h8af1aa0_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.15.0-h8af1aa0_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc-15.3.0-hfdd745d_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc_impl_linux-aarch64-15.3.0-h543efd9_7.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-11.4.3-noqt_de28336_4.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-qt-mutex-11.4.3-noqt_4.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-11.5.0-noqt_b7593c8_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-qt-mutex-11.5.0-noqt_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-core-6.33.0-h7661776_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-fullsimlight-6.33.0-h853b6e0_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-g4-6.33.0-hb0f4c66_1.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-fullsimlight-6.33.0-ha99e919_3.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-g4-6.33.0-hdc48dda_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-tools-6.33.0-hb0f4c66_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/git-2.56.1-pl5440he8b3b7f_1.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gxx-15.3.0-hfdd745d_7.conda
@@ -513,8 +513,8 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libev-4.33-h80f16a2_3.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libexpat-2.11.0-h4154aff_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libffi-3.7.0-hdaad0be_1.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype-2.14.3-h8af1aa0_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype6-2.14.3-h9cc7050_2.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype-2.15.0-h8af1aa0_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype6-2.15.0-h9cc7050_0.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgfortran-16.2.0-he9431aa_7.conda
       - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgfortran5-16.2.0-hc864f27_7.conda
@@ -598,14 +598,14 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/docopt-0.6.2-pyhd8ed1ab_2.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-abla-3.3-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-channeling-2.0.0-hd8ed1ab_0.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-8.8.0-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-9.0.0-hc364b38_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ensdfstate-3.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-incl-1.3.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ndl-4.7.1-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-particlexs-4.2.0-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-photonevaporation-6.1.2-hd8ed1ab_0.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-pii-1.3-hd8ed1ab_2.conda
-      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.2-hd8ed1ab_0.conda
+      - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.4-hc364b38_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-realsurface-2.2-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-saiddata-2.0-hd8ed1ab_1.conda
       - conda: https://conda.anaconda.org/conda-forge/noarch/geomodel-6.33.0-hc364b38_1.conda
@@ -1080,20 +1080,20 @@ packages:
     - fmt >=12.1.0,<12.2.0a0
   size: 199072
   timestamp: 1785915412102
-- conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.14.3-ha770c72_2.conda
-  sha256: 612a8e0c1a6ecae23da54d81ef395f6ebb5c8e4468ec2611593ebce75876a4e0
-  md5: 2d0ea23b23603e07ca47f23f949f67b6
+- conda: https://conda.anaconda.org/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
+  sha256: bd4790c10285fcef01639075cce78e601dd815e26ecb87ea01f6e6f3f51da800
+  md5: 8f587d5105f7cc17ca5cfb2c230f2a0c
   depends:
-  - libfreetype 2.14.3 ha770c72_2
-  - libfreetype6 2.14.3 h5e6c136_2
+  - libfreetype 2.15.0 ha770c72_0
+  - libfreetype6 2.15.0 h5e6c136_0
   license: GPL-2.0-only OR FTL
   purls: []
   run_exports:
     weak:
-    - libfreetype >=2.14.3
-    - libfreetype6 >=2.14.3
-  size: 175239
-  timestamp: 1786641011029
+    - libfreetype >=2.15.0
+    - libfreetype6 >=2.15.0
+  size: 175216
+  timestamp: 1796236519247
 - conda: https://conda.anaconda.org/conda-forge/linux-64/gcc-15.3.0-hc6a0c74_7.conda
   sha256: f362d14caab740de46f60d5ca8a4340066704ff573bc0a618030ceca3a2b7f87
   md5: f86312df66bf0d79961e8e185e4f9957
@@ -1124,59 +1124,59 @@ packages:
   run_exports: {}
   size: 83849972
   timestamp: 1790302722312
-- conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-11.4.3-noqt_56201ed_4.conda
-  sha256: f5666c6270d04bbb2a62485816ade6d6935c6592560994e66e4fbb991397ea90
-  md5: e22cf00eefd9606c1f1d9facb771d379
+- conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-11.5.0-noqt_b34af3c_0.conda
+  sha256: ab4192d7d67a2c9863ba3bc9b4b75bc0ecf809c1201981c509bd0f0e1b4b943b
+  md5: 2a24ef6e9076ec5f77ceb2e33a48b2fc
   depends:
-  - geant4-qt-mutex ==11.4.3 noqt_4
+  - geant4-qt-mutex ==11.5.0 noqt_0
   - expat
   - zlib
   - freetype
   - libgl-devel
   - geant4-data-abla 3.3.0.*
   - geant4-data-channeling 2.0.0.*
-  - geant4-data-emlow 8.8.0.*
+  - geant4-data-emlow 9.0.0.*
   - geant4-data-ensdfstate 3.0.0.*
   - geant4-data-incl 1.3.0.*
   - geant4-data-ndl 4.7.1.*
   - geant4-data-particlexs 4.2.0.*
   - geant4-data-photonevaporation 6.1.2.*
   - geant4-data-pii 1.3.0.*
-  - geant4-data-radioactivedecay 6.1.2.*
+  - geant4-data-radioactivedecay 6.1.4.*
   - geant4-data-realsurface 2.2.0.*
   - geant4-data-saiddata 2.0.0.*
+  - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
-  - __glibc >=2.17,<3.0.a0
+  - xorg-libxmu >=1.3.1,<2.0a0
+  - hdf5 >=1.14.6,<1.14.7.0a0
+  - libzlib >=1.3.2,<2.0a0
   - libgl >=1.7.0,<2.0a0
   - xorg-libx11 >=1.8.14,<2.0a0
-  - libzlib >=1.3.2,<2.0a0
-  - clhep >=2.4.7.2,<2.4.7.3.0a0
-  - libfreetype >=2.14.3
-  - libfreetype6 >=2.14.3
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libexpat >=2.11.0,<3.0a0
-  - xorg-libxmu >=1.3.1,<2.0a0
   - xerces-c >=3.3.0,<3.4.0a0
+  - libfreetype >=2.15.0
+  - libfreetype6 >=2.15.0
+  - clhep >=2.4.7.2,<2.4.7.3.0a0
+  - libexpat >=2.11.0,<3.0a0
   track_features:
   - geant4-p-0
   license: LicenseRef-Geant4
   purls: []
   run_exports:
     weak:
-    - geant4 >=11.4.3,<11.4.4.0a0
-  size: 23098201
-  timestamp: 1795877890362
-- conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-qt-mutex-11.4.3-noqt_4.conda
-  sha256: 4d30a32d13deac42d1f240e188c432133fa21a97ec9d4de4e526ac11ac89535a
-  md5: 93298d9eb27386059712ba22bc2163fb
+    - geant4 >=11.5.0,<11.5.1.0a0
+  size: 23409176
+  timestamp: 1796588633817
+- conda: https://conda.anaconda.org/conda-forge/linux-64/geant4-qt-mutex-11.5.0-noqt_0.conda
+  sha256: e3b3412a726085ad2c49c28169765de6c056c86213b5257790a253f08548c37f
+  md5: 3ba832988cd3d3a861d2fe75a9a0b3d3
   track_features:
   - geant4-qt-mutex-p-0
   license: LicenseRef-Geant4
   purls: []
   run_exports: {}
-  size: 13774
-  timestamp: 1795877887062
+  size: 12229
+  timestamp: 1796588626870
 - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-core-6.33.0-h36a9998_1.conda
   sha256: 8c63bf9e110c8ed7eef86a591fec2c36e37cc0ea4eeeed8edd566ae0c4039d1b
   md5: b8c083c32b3f2368aa3de8b93ec2b1d0
@@ -1193,50 +1193,50 @@ packages:
     - geomodel-core >=6.33.0,<6.34.0a0
   size: 988283
   timestamp: 1794078764852
-- conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-fullsimlight-6.33.0-ha846704_1.conda
-  sha256: b81734a8653156cd93734c3004a313ae114ff35432984f471b0e2d3178713d11
-  md5: bd532c9a050144b8e742731f3c0991eb
+- conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-fullsimlight-6.33.0-hf5d2c06_3.conda
+  sha256: 23687e69a10648970b1b1fe422114f540c202035a06895a973477fb62248d3ed
+  md5: 5d3a32866814286509c5b0fdadd8cb84
   depends:
-  - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
-  - geomodel-g4 >=6.33.0,<6.34.0a0
-  - geomodel-tools >=6.33.0,<6.34.0a0
-  - xerces-c >=3.3.0,<3.4.0a0
-  - geant4 >=11.4.3,<11.4.4.0a0
-  - geomodel-core >=6.33.0,<6.34.0a0
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libfreetype >=2.14.3
-  - libfreetype6 >=2.14.3
+  - __glibc >=2.17,<3.0.a0
   - clhep >=2.4.7.2,<2.4.7.3.0a0
+  - geant4 >=11.5.0,<11.5.1.0a0
+  - geomodel-tools >=6.33.0,<6.34.0a0
+  - hdf5 >=1.14.6,<1.14.7.0a0
+  - libfreetype >=2.15.0
+  - libfreetype6 >=2.15.0
+  - geomodel-g4 >=6.33.0,<6.34.0a0
+  - geomodel-core >=6.33.0,<6.34.0a0
+  - xerces-c >=3.3.0,<3.4.0a0
   license: Apache-2.0
   license_family: APACHE
   purls: []
   run_exports:
     weak:
     - geomodel-fullsimlight >=6.33.0,<6.34.0a0
-  size: 913826
-  timestamp: 1794078764852
-- conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-g4-6.33.0-h3894e2d_1.conda
-  sha256: 5c6091689f0ed1a1afbfa28f4c3037c4f7b1ce684a062ed8c4abd11972aa4fef
-  md5: f1a86c2ad860974e14bb39fc43a7af8c
+  size: 924489
+  timestamp: 1797114511542
+- conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-g4-6.33.0-he0857f0_3.conda
+  sha256: f2b1431559e052c915f11db9b0efb35d0d546a7b91d6efecb1cdacf5ba3bee43
+  md5: 9d35173b4b87440612f9cfd9e5d073fc
   depends:
   - __glibc >=2.17,<3.0.a0
   - libstdcxx >=15
   - libgcc >=15
-  - geant4 >=11.4.3,<11.4.4.0a0
   - clhep >=2.4.7.2,<2.4.7.3.0a0
+  - libfreetype >=2.15.0
+  - libfreetype6 >=2.15.0
   - geomodel-core >=6.33.0,<6.34.0a0
-  - libfreetype >=2.14.3
-  - libfreetype6 >=2.14.3
+  - geant4 >=11.5.0,<11.5.1.0a0
   license: Apache-2.0
   license_family: APACHE
   purls: []
   run_exports:
     weak:
     - geomodel-g4 >=6.33.0,<6.34.0a0
-  size: 123047
-  timestamp: 1794078764852
+  size: 123831
+  timestamp: 1797114511542
 - conda: https://conda.anaconda.org/conda-forge/linux-64/geomodel-tools-6.33.0-h3894e2d_1.conda
   sha256: 4d56c1f7fc31ea4ece6ae364b6e0727dfc9f1d5f144739e66fe4d7db0b5f7318
   md5: fb32568bcb500b7848237808ac8bdc94
@@ -1537,31 +1537,31 @@ packages:
     - libffi >=3.7.0,<3.8.0a0
   size: 68004
   timestamp: 1787753412298
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.14.3-ha770c72_2.conda
-  sha256: fb12ecb46c30d18d928c0e8fc346ab13b5f6fc8a9cacae4f2f4bb188782586f5
-  md5: f8054e759d0ddddaf34a5c8fedc900a1
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
+  sha256: e57e404fda60d34374eb7c7bce217af9d42c54c4cccfc7b37efceffa15bb8794
+  md5: 21c9cdb6ae69670a5a5066255af07a65
   depends:
-  - libfreetype6 >=2.14.3
+  - libfreetype6 >=2.15.0
   license: GPL-2.0-only OR FTL
   purls: []
   run_exports: {}
-  size: 8407
-  timestamp: 1786641007099
-- conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.14.3-h5e6c136_2.conda
-  sha256: ec607dd5445dd17ff6bf8b7fe6832e5504c226dd91d3aaea7ba83569808b0ce4
-  md5: b72a266a9317036fd0464cb98b027cd0
+  size: 8686
+  timestamp: 1796236517929
+- conda: https://conda.anaconda.org/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
+  sha256: 62c78e23a7493fb6552906b6fed459817a1185f54e98b461db061f1cfef918a5
+  md5: f756c213f1e03c398681a103d6071147
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=15
-  - libpng >=1.6.58,<1.7.0a0
+  - libpng >=1.6.59,<1.7.0a0
   - libzlib >=1.3.2,<2.0a0
   constrains:
-  - freetype >=2.14.3
+  - freetype >=2.15.0
   license: GPL-2.0-only OR FTL
   purls: []
   run_exports: {}
-  size: 387671
-  timestamp: 1786641006460
+  size: 401958
+  timestamp: 1796236517341
 - conda: https://conda.anaconda.org/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
   sha256: e031634c3a928f9594eba868bc46ef5230d6571a364a0c63215b06c4563bfcea
   md5: 735629b400b70eeab21a2ba8f5b1c2ce
@@ -2913,20 +2913,20 @@ packages:
     - fmt >=12.1.0,<12.2.0a0
   size: 197306
   timestamp: 1785915387774
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.14.3-h8af1aa0_2.conda
-  sha256: 7af9e368efdaf59e0709ae89c2e7f0ce0e1067a857958f367318ff3c27209a64
-  md5: f5d76071be867597bab18a0e45d588e1
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/freetype-2.15.0-h8af1aa0_0.conda
+  sha256: 19968af076d092faeb9015bd4a1311bd84f0825d3ceb6affb2ede94e63889c3a
+  md5: 71d6796fd57e821db940fbc0690f2b4e
   depends:
-  - libfreetype 2.14.3 h8af1aa0_2
-  - libfreetype6 2.14.3 h9cc7050_2
+  - libfreetype 2.15.0 h8af1aa0_0
+  - libfreetype6 2.15.0 h9cc7050_0
   license: GPL-2.0-only OR FTL
   purls: []
   run_exports:
     weak:
-    - libfreetype >=2.14.3
-    - libfreetype6 >=2.14.3
-  size: 174712
-  timestamp: 1786640946309
+    - libfreetype >=2.15.0
+    - libfreetype6 >=2.15.0
+  size: 175791
+  timestamp: 1796236497723
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/gcc-15.3.0-hfdd745d_7.conda
   sha256: 83761e8fe27e7ffc9134662bee77523f011299d7a781cceb3ee0300474748aa8
   md5: 3ee778b8a6192bf8f61687c3c44fb6c9
@@ -2957,58 +2957,58 @@ packages:
   run_exports: {}
   size: 75249934
   timestamp: 1790302274160
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-11.4.3-noqt_de28336_4.conda
-  sha256: 160b0f7da3c668fa6aaf6afb59e5bb436a6177c2f07ae56cd910aa0d72ed0c1f
-  md5: 261b12c698a8d56f026bd477c9feb902
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-11.5.0-noqt_b7593c8_0.conda
+  sha256: 874bc6b30af906acd54880de1e73614361d582cb7dfb8b57a952d2588c131bae
+  md5: 2f4cdbd84bec42acb8ed33a10b3513da
   depends:
-  - geant4-qt-mutex ==11.4.3 noqt_4
+  - geant4-qt-mutex ==11.5.0 noqt_0
   - expat
   - zlib
   - freetype
   - libgl-devel
   - geant4-data-abla 3.3.0.*
   - geant4-data-channeling 2.0.0.*
-  - geant4-data-emlow 8.8.0.*
+  - geant4-data-emlow 9.0.0.*
   - geant4-data-ensdfstate 3.0.0.*
   - geant4-data-incl 1.3.0.*
   - geant4-data-ndl 4.7.1.*
   - geant4-data-particlexs 4.2.0.*
   - geant4-data-photonevaporation 6.1.2.*
   - geant4-data-pii 1.3.0.*
-  - geant4-data-radioactivedecay 6.1.2.*
+  - geant4-data-radioactivedecay 6.1.4.*
   - geant4-data-realsurface 2.2.0.*
   - geant4-data-saiddata 2.0.0.*
-  - libgcc >=15
   - libstdcxx >=15
-  - xorg-libxmu >=1.3.1,<2.0a0
-  - clhep >=2.4.7.2,<2.4.7.3.0a0
-  - libzlib >=1.3.2,<2.0a0
-  - libexpat >=2.11.0,<3.0a0
+  - libgcc >=15
   - xorg-libx11 >=1.8.14,<2.0a0
-  - hdf5 >=1.14.6,<1.14.7.0a0
-  - libgl >=1.7.0,<2.0a0
+  - xorg-libxmu >=1.3.1,<2.0a0
+  - libexpat >=2.11.0,<3.0a0
   - xerces-c >=3.3.0,<3.4.0a0
-  - libfreetype >=2.14.3
-  - libfreetype6 >=2.14.3
+  - libzlib >=1.3.2,<2.0a0
+  - libgl >=1.7.0,<2.0a0
+  - hdf5 >=1.14.6,<1.14.7.0a0
+  - libfreetype >=2.15.0
+  - libfreetype6 >=2.15.0
+  - clhep >=2.4.7.2,<2.4.7.3.0a0
   track_features:
   - geant4-p-0
   license: LicenseRef-Geant4
   purls: []
   run_exports:
     weak:
-    - geant4 >=11.4.3,<11.4.4.0a0
-  size: 22364917
-  timestamp: 1795877908501
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-qt-mutex-11.4.3-noqt_4.conda
-  sha256: 66a0942b66c2bc7b0f3d5cbc066b94c0683d586454c1a1f5e1c92648debef1a4
-  md5: 8d05d869dc741f875f80e3f9fdbb47bb
+    - geant4 >=11.5.0,<11.5.1.0a0
+  size: 22693834
+  timestamp: 1796588630354
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geant4-qt-mutex-11.5.0-noqt_0.conda
+  sha256: abed7fec3a9d2ec2921093ba51dc5c2f0648d6d0711b6064d2dea6899bb6723b
+  md5: 1da510d175ec86bab450a6332b438cf9
   track_features:
   - geant4-qt-mutex-p-0
   license: LicenseRef-Geant4
   purls: []
   run_exports: {}
-  size: 13781
-  timestamp: 1795877908501
+  size: 12227
+  timestamp: 1796588630354
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-core-6.33.0-h7661776_1.conda
   sha256: 6ddcf0ab48948f05aadc47ee8eb411a08eaa56e0a4e511ae90cf9ad95605d995
   md5: 48538444c3e3384ec5e0e4410bdfd25e
@@ -3024,48 +3024,48 @@ packages:
     - geomodel-core >=6.33.0,<6.34.0a0
   size: 928580
   timestamp: 1794078793794
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-fullsimlight-6.33.0-h853b6e0_1.conda
-  sha256: 7df3fcaa7460723016d77593f52abad3a2c6eec31b6ae7cca64609774e0b5cd3
-  md5: fadcf34e7edb053c57e1b6b34d78dd2f
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-fullsimlight-6.33.0-ha99e919_3.conda
+  sha256: cc2b44374ff7d7ce4644b398d5942a8ed40b0125fcb0dc939ccebd29b6e095b0
+  md5: 67b06214fa22da8287f58dbf2e4ca0ed
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - geomodel-core >=6.33.0,<6.34.0a0
-  - xerces-c >=3.3.0,<3.4.0a0
-  - clhep >=2.4.7.2,<2.4.7.3.0a0
-  - geant4 >=11.4.3,<11.4.4.0a0
-  - geomodel-tools >=6.33.0,<6.34.0a0
-  - hdf5 >=1.14.6,<1.14.7.0a0
   - geomodel-g4 >=6.33.0,<6.34.0a0
-  - libfreetype >=2.14.3
-  - libfreetype6 >=2.14.3
+  - geomodel-tools >=6.33.0,<6.34.0a0
+  - clhep >=2.4.7.2,<2.4.7.3.0a0
+  - xerces-c >=3.3.0,<3.4.0a0
+  - libfreetype >=2.15.0
+  - libfreetype6 >=2.15.0
+  - geant4 >=11.5.0,<11.5.1.0a0
+  - hdf5 >=1.14.6,<1.14.7.0a0
   license: Apache-2.0
   license_family: APACHE
   purls: []
   run_exports:
     weak:
     - geomodel-fullsimlight >=6.33.0,<6.34.0a0
-  size: 844433
-  timestamp: 1794078793794
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-g4-6.33.0-hb0f4c66_1.conda
-  sha256: 0eee588d8443fb86c3d8c062e146389ba6c5307cb03cb6aa0c944e5ec319041f
-  md5: 12fd7d7035ea682c0695348b35a6e102
+  size: 866835
+  timestamp: 1797114524331
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-g4-6.33.0-hdc48dda_3.conda
+  sha256: d52b016d87d1e7855455720f028a7cb3e61c82799d854274f3bf7cc43d29c338
+  md5: 4be4c84e5d6e7cdfbae987464ed35368
   depends:
   - libstdcxx >=15
   - libgcc >=15
-  - libfreetype >=2.14.3
-  - libfreetype6 >=2.14.3
-  - geant4 >=11.4.3,<11.4.4.0a0
-  - clhep >=2.4.7.2,<2.4.7.3.0a0
   - geomodel-core >=6.33.0,<6.34.0a0
+  - libfreetype >=2.15.0
+  - libfreetype6 >=2.15.0
+  - geant4 >=11.5.0,<11.5.1.0a0
+  - clhep >=2.4.7.2,<2.4.7.3.0a0
   license: Apache-2.0
   license_family: APACHE
   purls: []
   run_exports:
     weak:
     - geomodel-g4 >=6.33.0,<6.34.0a0
-  size: 118928
-  timestamp: 1794078793794
+  size: 119795
+  timestamp: 1797114524331
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/geomodel-tools-6.33.0-hb0f4c66_1.conda
   sha256: d1c5d33ae3e508cf53dd2bfeb9cdde3dc13502357ceb024e0a725802eec08d3a
   md5: ed3c34e2d609fbcc84e61be5c9cc397f
@@ -3349,30 +3349,30 @@ packages:
     - libffi >=3.7.0,<3.8.0a0
   size: 63137
   timestamp: 1787753382033
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype-2.14.3-h8af1aa0_2.conda
-  sha256: 1e6ba895a397ee4fc1646f21000903ad13d93e9e6d9a7fb4dcef1baa837970bf
-  md5: 9d7e520ae06d08185ef2d500ff116d30
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype-2.15.0-h8af1aa0_0.conda
+  sha256: 9e7500cf82fe7d56b4897dda506a1c0a47bc3804759fedfa8d50c5297086c955
+  md5: 980074ecf68e5c54f0044be32547e707
   depends:
-  - libfreetype6 >=2.14.3
+  - libfreetype6 >=2.15.0
   license: GPL-2.0-only OR FTL
   purls: []
   run_exports: {}
-  size: 8409
-  timestamp: 1786640943558
-- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype6-2.14.3-h9cc7050_2.conda
-  sha256: d29eac57042f2362d4e45c63a4a78d64a30e5284b1da29b99e0c1526671dd4c3
-  md5: f7ee9de31f98281a3e451e496fbee3b5
+  size: 8646
+  timestamp: 1796236495649
+- conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libfreetype6-2.15.0-h9cc7050_0.conda
+  sha256: 3c90642318e021ffc241670f040a7699c23ca20a75ec4c64d60e09adcd336d35
+  md5: 19892008b3554c9a64e3bd58e6d87b1a
   depends:
   - libgcc >=15
-  - libpng >=1.6.58,<1.7.0a0
+  - libpng >=1.6.59,<1.7.0a0
   - libzlib >=1.3.2,<2.0a0
   constrains:
-  - freetype >=2.14.3
+  - freetype >=2.15.0
   license: GPL-2.0-only OR FTL
   purls: []
   run_exports: {}
-  size: 445035
-  timestamp: 1786640942903
+  size: 461245
+  timestamp: 1796236494632
 - conda: https://conda.anaconda.org/conda-forge/linux-aarch64/libgcc-16.2.0-h205dda4_7.conda
   sha256: eae7a3449d5a3b5351c5427137c076cc3fc826645c7bfc42dc10772b783826f1
   md5: 489d5c9dc62265b3f6a57f9a106f1caf
@@ -4522,14 +4522,14 @@ packages:
   run_exports: {}
   size: 9713927
   timestamp: 1775894581933
-- conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-8.8.0-hd8ed1ab_0.conda
-  sha256: cd5cc7031be23c3a296fc824616091696fac82e7022df8d3c118c190e794b8e0
-  md5: 8c91b3ed7af9f61b9c48ca1a556920a1
-  license: OTHER
+- conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-emlow-9.0.0-hc364b38_0.conda
+  sha256: f530b5bce93bcd1c99ac489477ed0847d2fa082af09d26d3d713671bec2fcd4f
+  md5: 03849d3de7042098e3d354e0ece4c58d
+  license: LicenseRef-Geant4
   purls: []
   run_exports: {}
-  size: 306678660
-  timestamp: 1775893926204
+  size: 334423638
+  timestamp: 1796575263993
 - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-ensdfstate-3.0-hd8ed1ab_0.conda
   sha256: 93858ea8dcce9dd0d25d59fd311052bf29763498cdba1c687b1934b082917f45
   md5: 06d167fea03e8130dc9fa3001b79d3b7
@@ -4578,14 +4578,14 @@ packages:
   run_exports: {}
   size: 2607821
   timestamp: 1723199100680
-- conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.2-hd8ed1ab_0.conda
-  sha256: 0928ad4205286a1b7548c4fecb0301fd94d0bc3fa77f742e7fb0bef3d0809799
-  md5: 7cc174723dae48987baf261c6275b41e
-  license: OTHER
+- conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-radioactivedecay-6.1.4-hc364b38_1.conda
+  sha256: 3c6bb8b58d2c97deab08ebfae3257373a58cd5f641008b3f9757553f17b84f27
+  md5: 061abab8446abaa5803a822f3536964a
+  license: LicenseRef-Geant4
   purls: []
   run_exports: {}
-  size: 765178
-  timestamp: 1733582185711
+  size: 939288
+  timestamp: 1796578263056
 - conda: https://conda.anaconda.org/conda-forge/noarch/geant4-data-realsurface-2.2-hd8ed1ab_1.conda
   sha256: 5e9a0b818421df0bd57152abbba0e44ab8ec069bf14f1855fd5884f4ab804cb5
   md5: d07aeee76849137ce8516ad442a2277a
