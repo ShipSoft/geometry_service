@@ -41,7 +41,7 @@ geometry_thread  the one thread allowed to create Geant4 geometry
   `std::call_once`). Users that only need the GeoModel tree never pay for it,
   and the caller decides which thread creates the Geant4 volumes. No
   `G4RunManager` is needed.
-- Geant4 MT allows only one geometry-creating thread per process. When more
+- Geant4 MT supports creating geometry on one thread only. When more
   than one component touches Geant4 geometry, run conversion and scanning
   through `SHiP::geometry_thread()`.
 

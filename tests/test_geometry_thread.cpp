@@ -199,7 +199,8 @@ TEST_CASE("SharedFromFileTest.MissingFileThrows", "[shared_registry]") {
 // (world placement, region, full geometry close) share the geometry through
 // SHiP::geometry_thread(); a worker-style thread replicates the split-class
 // arrays and reads. Before the shared thread existed, the second user's
-// touch of the converted volumes segfaulted (Geant4 bug #2747). The stores
+// touch of the converted volumes segfaulted on Geant4 releases before
+// 11.4.3 (Geant4 bug #2747). The stores
 // are cleaned at the end so later tests (and static teardown) see none of
 // the volumes created here.
 TEST_CASE("GeometryThreadTest.TwoGeant4UsersShareOneCreatorThread", "[geometry_thread]") {
