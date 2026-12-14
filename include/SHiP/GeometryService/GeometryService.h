@@ -44,8 +44,8 @@ class GeometryService final : public IGeometryService {
     /// and freed once the last owner releases it.
     ///
     /// All conversion and navigation on a shared instance must run on
-    /// SHiP::geometry_thread() (see GeometryThread.h): Geant4 permits only
-    /// one geometry-creating thread per process. Reloading a file after a
+    /// SHiP::geometry_thread() (see GeometryThread.h): Geant4 supports
+    /// creating geometry on one thread only. Reloading a file after a
     /// converted instance has expired is safe: each conversion uses its own
     /// VolumeBuilder caches, while the Geant4 volumes of the expired
     /// conversion stay in the global stores.

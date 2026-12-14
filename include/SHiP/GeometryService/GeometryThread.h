@@ -84,13 +84,13 @@ class GeometryThread {
 
 /// The process-wide Geant4 geometry thread, shared by every geometry user
 /// (GENIE geometry analyzers, the Geant4 run-manager master) and never torn
-/// down (a parked thread at exit is harmless). Geant4 MT allows only a
-/// single geometry-*creating* thread per process: G4GeomSplitter's slot
-/// count is shared across threads while the data array is thread-local, so
-/// a second creating thread writes through its still-null array pointer the
-/// moment the first thread has grown the shared count (Geant4 bug #2747,
-/// verified with the conda Geant4 11.3 build). Defined in the shared
-/// library so dlopened plugins all see the same instance.
+/// down (a parked thread at exit is harmless). Geant4 MT expects all
+/// geometry to be *created* by its master thread, and does not support
+/// creating it on several threads. Before Geant4 11.4.3 a second creating
+/// thread also crashed: G4GeomSplitter shared its slot count across threads
+/// but kept the data array thread-local, so that thread wrote through a
+/// still-null array pointer (Geant4 bug #2747, fixed in 11.4.3). Defined in
+/// the shared library so dlopened plugins all see the same instance.
 GeometryThread& geometry_thread();
 
 /// Empties the Geant4 geometry stores (regions, physical and logical volumes,
