@@ -1,5 +1,7 @@
 # SHiP Geometry Service
 
+[![codecov](https://codecov.io/gh/ShipSoft/geometry_service/graph/badge.svg)](https://codecov.io/gh/ShipSoft/geometry_service)
+
 A framework-agnostic C++23 library that wraps the SHiP GeoModel geometry behind a
 stable interface. The design follows the patterns of DD4HEP's `IGeoSvc` (LHCb/key4hep)
 and ALICE O2's `GeometryManager`.
