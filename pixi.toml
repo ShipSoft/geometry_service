@@ -93,6 +93,9 @@ cmake -S . -B build -G Ninja \
 """ }
 build = { cmd = "cmake --build build -j", depends-on = ["configure"] }
 test = { cmd = "ctest --test-dir build --output-on-failure --no-tests=error", depends-on = ["build"] }
+# Install shared and static builds and build tests/consumers against each,
+# which exercises the installed package config.
+check-consumers = "bash scripts/check-consumers.sh"
 
 # Linting / formatting toolchain. prek orchestrates the hooks; the tools come
 # from this environment so versions are tracked in pixi.lock and run identically
