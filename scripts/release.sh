@@ -18,8 +18,9 @@ The script must be run from a clean working tree. It will:
   1. bump the VERSION line in CMakeLists.txt
   2. bump version and date-released in CITATION.cff (if present)
   3. bump the [package] version in pixi.toml (if present)
-  4. regenerate CHANGELOG.md with `git cliff --tag v<version>`
-  5. create commit `chore(release): v<version>`
+  4. bump the version in recipe/recipe.yaml (if present)
+  5. regenerate CHANGELOG.md with `git cliff --tag v<version>`
+  6. create commit `chore(release): v<version>`
 
 No tag is created and nothing is pushed. Open a pull request for the release
 commit and, once it is merged, find the release commit on main and tag it.
@@ -148,6 +149,23 @@ if [[ -f "${PIXI_FILE}" ]]; then
         fi
     elif grep -qE '^\[package\]' "${PIXI_FILE}"; then
         echo "error: ${PIXI_FILE} has a [package] section but no bumpable top-level version key" >&2
+        exit 70
+    fi
+fi
+
+# The dev recipe for the split conda packages carries its own version, which
+# build-local-channel stamps on what it builds from this checkout.
+RECIPE_FILE="recipe/recipe.yaml"
+if [[ -f "${RECIPE_FILE}" ]]; then
+    RECIPE_MATCHES="$(grep -cE '^  version: "[0-9]+\.[0-9]+\.[0-9]+"$' "${RECIPE_FILE}" || true)"
+    if [[ "${RECIPE_MATCHES}" -ne 1 ]]; then
+        echo "error: expected exactly one context version in ${RECIPE_FILE} (found ${RECIPE_MATCHES})" >&2
+        exit 70
+    fi
+    RELEASE_FILES+=("${RECIPE_FILE}")
+    sed -i -E "s/^  version: \"[0-9]+\.[0-9]+\.[0-9]+\"$/  version: \"${VERSION}\"/" "${RECIPE_FILE}"
+    if ! grep -qE "^  version: \"${VERSION//./\\.}\"$" "${RECIPE_FILE}"; then
+        echo "error: failed to update version in ${RECIPE_FILE}" >&2
         exit 70
     fi
 fi
