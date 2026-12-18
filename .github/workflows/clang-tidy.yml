@@ -14,3 +14,17 @@ jobs:
       contents: read
       pull-requests: write
     uses: ShipSoft/.github/.github/workflows/clang-tidy.yml@main
+    with:
+      # The default patterns, minus tests/consumers: those are separate
+      # projects, so the main build has no compile commands for them.
+      pathspecs: |
+        *.c
+        *.cc
+        *.cpp
+        *.cxx
+        *.h
+        *.hh
+        *.hpp
+        *.hxx
+        :(exclude)*LinkDef.h
+        :(exclude)tests/consumers/
