@@ -11,6 +11,7 @@
 #include <memory>
 #include <stdexcept>
 #include <string>
+#include <system_error>
 #include <unistd.h>
 
 using SHiP::GeometryService;
@@ -57,9 +58,30 @@ class InstalledGeometry {
     [[nodiscard]] std::filesystem::path file(const std::string& name) const {
         return m_root / "share" / "geometry" / name;
     }
+    [[nodiscard]] const std::filesystem::path& root() const { return m_root; }
 
    private:
     std::filesystem::path m_root;
+};
+
+// Changes the working directory for the lifetime of the object.
+class WorkingDirectory {
+   public:
+    explicit WorkingDirectory(const std::filesystem::path& path)
+        : m_previous{std::filesystem::current_path()} {
+        std::filesystem::current_path(path);
+    }
+    ~WorkingDirectory() {
+        std::error_code ignored;
+        std::filesystem::current_path(m_previous, ignored);
+    }
+    WorkingDirectory(const WorkingDirectory&) = delete;
+    WorkingDirectory& operator=(const WorkingDirectory&) = delete;
+    WorkingDirectory(WorkingDirectory&&) = delete;
+    WorkingDirectory& operator=(WorkingDirectory&&) = delete;
+
+   private:
+    std::filesystem::path m_previous;
 };
 
 }  // namespace
@@ -85,6 +107,16 @@ TEST_CASE("ResolveGeometryDbPath.MissingPathWithDirectoryDoesNotFallBack", "[geo
     // different, missing file.
     const InstalledGeometry installed{"installed.db"};
     CHECK_THROWS_AS(SHiP::resolveGeometryDbPath("mistyped/installed.db"), std::runtime_error);
+}
+
+TEST_CASE("ResolveGeometryDbPath.EmptyRootCountsAsUnset", "[geometry_service]") {
+    // With an empty root, the lookup would become share/geometry/<name> in
+    // the working directory, where this test puts a file of that name.
+    const InstalledGeometry installed{"installed.db"};
+    const WorkingDirectory cwd{installed.root()};
+    // NOLINTNEXTLINE(concurrency-mt-unsafe): single-threaded test setup
+    setenv("SHIPGEOMETRY_ROOT", "", 1);
+    CHECK_THROWS_AS(SHiP::resolveGeometryDbPath("installed.db"), std::runtime_error);
 }
 
 TEST_CASE("ResolveGeometryDbPath.EmptyPathThrows", "[geometry_service]") {

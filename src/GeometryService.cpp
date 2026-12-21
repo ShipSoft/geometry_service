@@ -186,8 +186,10 @@ std::filesystem::path resolveGeometryDbPath(const std::filesystem::path& path) {
         return path;
     }
     if (!path.empty() && path == path.filename()) {
+        // An empty value counts as unset: it would make the lookup relative to
+        // the working directory.
         // NOLINTNEXTLINE(concurrency-mt-unsafe): read-only, at configuration time
-        if (const auto* root = std::getenv("SHIPGEOMETRY_ROOT")) {
+        if (const auto* root = std::getenv("SHIPGEOMETRY_ROOT"); root != nullptr && *root != '\0') {
             auto resolved = std::filesystem::path{root} / "share" / "geometry" / path;
             if (std::filesystem::exists(resolved)) {
                 return resolved;
