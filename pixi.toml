@@ -36,7 +36,7 @@ geomodel-core = ">=6.30"
 geomodel-g4 = ">=6.30"
 # Same version as global-variants.yaml in ship-conda-recipes.
 # noqt: see [dependencies] below.
-geant4 = { version = "11.4.3.*", build = "noqt*" }
+geant4 = { version = "11.5.0.*", build = "noqt*" }
 mp-units = "*"
 eigen-abi-devel = "*"
 nlohmann_json = "*"
