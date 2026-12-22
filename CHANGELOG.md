@@ -2,6 +2,58 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.7.0] - 2026-12-22
+
+### Features
+
+- Add resolveGeometryDbPath and clean_geant4_geometry_stores
+
+### Bug fixes
+
+- Fall back to std::function where std::move_only_function is missing
+- *(pixi)* Diff clang-tidy-diff against the merge base
+- Reject an empty geometry database path
+- Relock the coverage environment
+- Treat an empty SHIPGEOMETRY_ROOT as unset
+
+### Refactor
+
+- [**breaking**] Reach the geometry through its post-0.3.0 names
+- Apply clang-tidy's mechanical fixes
+- Hold the Geant4 world or its conversion error in one member
+- [**breaking**] Split the library into core, GeoModel and Geant4 parts
+  - `find_package(SHiPGeometryService)` accepts only the requested minor
+    version, so a request for 0.6 no longer finds 0.7
+
+### Documentation
+
+- Link documentation site from README
+- Add a Codecov badge to the README
+- Update the geometry-thread rationale for the #2747 fix
+
+### Testing
+
+- Check the installed config from consumers
+
+### Miscellaneous
+
+- Add CODEOWNERS
+- Sync shared configs
+- Update pixi lock file
+- Open automated PRs as ship's mate
+- Fail pull requests on new clang-tidy findings
+- Update pixi lock file
+- Measure test coverage and upload it to Codecov
+- Move pixi lock updates to Renovate
+
+### Build
+
+- Pin Geant4 to 11.4.3
+- Update the GeoModel packages in the lock file
+- Require LLVM 20 for the clang-tidy-diff task
+- *(pixi)* Drop the expat, zlib and freetype workaround
+- Build the package against Geant4 11.5.0
+- Add a recipe for the split conda packages
 ## [0.6.0] - 2026-10-19
 
 ### Refactor
