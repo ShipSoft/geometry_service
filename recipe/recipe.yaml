@@ -8,6 +8,8 @@
 # channel. The only difference from the release recipe is the source (this
 # checkout instead of the release tarball); keep everything else in lockstep.
 context:
+  # Shared-library suffix, for the tests.
+  shlib_ext: ${{ "dylib" if osx else "so" }}
   version: "0.7.0"
 
 recipe:
@@ -22,6 +24,8 @@ build:
   skip:
     - win
 
+# geometry-service-core has no Geant4, and geometry-service-g4 adds the
+# Geant4 component.
 outputs:
   - staging:
       name: geometry-service-build
@@ -38,18 +42,15 @@ outputs:
         - ${{ compiler('cxx') }}
         - if: linux
           then: sysroot_${{ target_platform }} 2.17.*
+          else: ${{ stdlib('c') }}
         - cmake
         - make
       host:
         - geomodel-core
         - geomodel-g4
         - geant4
-        # Geant4Config.cmake calls find_dependency() on all three; see
-        # "Known upstream workarounds" in the ship-conda-recipes README.
-        - expat
-        - zlib
-        - freetype
-        # GeoModelCore's CMake config looks for Eigen3.
+        # GeoModel consumers need it in host; see "Known upstream
+        # workarounds" in the ship-conda-recipes README.
         - eigen-abi-devel
 
   # Core and GeoModel components: no Geant4.
@@ -58,7 +59,9 @@ outputs:
     inherit: geometry-service-build
     build:
       files:
-        - lib/libSHiPGeometryService.so*
+        # The library and its versioned names, on Linux and macOS. The
+        # G4 library's name has no dot after "Service", so it isn't matched.
+        - lib/libSHiPGeometryService.*
         - include/SHiP/GeometryService/GeometryService.h
         - include/SHiP/GeometryService/GeoModel.h
         - lib/cmake/SHiPGeometryService/SHiPGeometryServiceConfig.cmake
@@ -79,15 +82,12 @@ outputs:
         from_package:
           - geomodel-g4
           - geant4
-          - expat
-          - zlib
-          - freetype
     tests:
       - script:
-          - test -f $PREFIX/lib/libSHiPGeometryService.so
+          - test -f $PREFIX/lib/libSHiPGeometryService.${{ shlib_ext }}
           - test -f $PREFIX/include/SHiP/GeometryService/GeometryService.h
           - test -f $PREFIX/include/SHiP/GeometryService/GeoModel.h
-          - test ! -e $PREFIX/lib/libSHiPGeometryServiceG4.so
+          - test ! -e $PREFIX/lib/libSHiPGeometryServiceG4.${{ shlib_ext }}
           - test ! -e $PREFIX/include/SHiP/GeometryService/IGeometryService.h
           - grep -q "SHiP::GeometryService" $PREFIX/lib/cmake/SHiPGeometryService/SHiPGeometryServiceTargets.cmake
 
@@ -96,7 +96,7 @@ outputs:
     inherit: geometry-service-build
     build:
       files:
-        - lib/libSHiPGeometryServiceG4.so*
+        - lib/libSHiPGeometryServiceG4.*
         - include/SHiP/GeometryService/Geant4Geometry.h
         - include/SHiP/GeometryService/G4RayScanner.h
         - include/SHiP/GeometryService/GeometryThread.h
@@ -107,17 +107,13 @@ outputs:
         - ${{ pin_subpackage('geometry-service-core', exact=True) }}
         - geomodel-g4
         # The G4 component's find_dependency(Geant4) needs geant4's CMake
-        # config, which calls find_dependency() on all three; see "Known
-        # upstream workarounds" in the ship-conda-recipes README.
+        # config.
         - geant4
-        - expat
-        - zlib
-        - freetype
       run_exports:
         - ${{ pin_subpackage('geometry-service-g4', upper_bound='x.x') }}
     tests:
       - script:
-          - test -f $PREFIX/lib/libSHiPGeometryServiceG4.so
+          - test -f $PREFIX/lib/libSHiPGeometryServiceG4.${{ shlib_ext }}
           - test -f $PREFIX/include/SHiP/GeometryService/Geant4Geometry.h
           - test -f $PREFIX/lib/cmake/SHiPGeometryService/SHiPGeometryServiceG4Targets.cmake
 
