@@ -151,3 +151,14 @@ TEST_CASE("ResolveGeometryDbPath.DirectoryIsNotADatabase", "[geometry_service]")
     CHECK_THROWS_WITH(SHiP::resolveGeometryDbPath("directory.db"),
                       ContainsSubstring("(not a regular file)"));
 }
+
+TEST_CASE("ResolveGeometryDbPath.UncheckableBareNameDoesNotFallBack", "[geometry_service]") {
+    // A symlink loop in the working directory cannot be checked; it may be
+    // the file meant, so the installed file of that name is not used.
+    // (A loop rather than a permission error, which root would bypass.)
+    const InstalledGeometry installed{"installed.db"};
+    const WorkingDirectory cwd{installed.root()};
+    std::filesystem::create_symlink("installed.db", installed.root() / "installed.db");
+    CHECK_THROWS_WITH(SHiP::resolveGeometryDbPath("installed.db"),
+                      ContainsSubstring("The installed geometry was not searched"));
+}

@@ -116,18 +116,26 @@ PVConstLink geoModelWorld(const GeometryService& service) {
 
 namespace {
 
-// Empty if `path` names a regular file (following symlinks), else why not.
-std::string whyNotARegularFile(const std::filesystem::path& path) {
+// Why `path` does not name a regular file (following symlinks): `why` is
+// empty if it does. `system_error` marks a failure to check, such as a
+// permission error or a symlink loop, rather than a missing or non-regular
+// file.
+struct FileCheck {
+    std::string why;
+    bool system_error = false;
+};
+
+FileCheck whyNotARegularFile(const std::filesystem::path& path) {
     std::error_code error;
     const auto status = std::filesystem::status(path, error);
     if (status.type() == std::filesystem::file_type::not_found) {
-        return "no such file";
+        return {.why = "no such file"};
     }
     if (error) {
-        return error.message();
+        return {.why = error.message(), .system_error = true};
     }
     if (!std::filesystem::is_regular_file(status)) {
-        return "not a regular file";
+        return {.why = "not a regular file"};
     }
     return {};
 }
@@ -138,15 +146,24 @@ std::filesystem::path resolveGeometryDbPath(const std::filesystem::path& path) {
     if (path.empty()) {
         throw std::runtime_error("Cannot locate geometry database: the path is empty");
     }
-    const auto why = whyNotARegularFile(path);
-    if (why.empty()) {
+    const auto check = whyNotARegularFile(path);
+    if (check.why.empty()) {
         return path;
     }
-    std::string message = "Cannot locate geometry database '" + path.string() + "' (" + why + ").";
+    std::string message =
+        "Cannot locate geometry database '" + path.string() + "' (" + check.why + ").";
     if (path != path.filename()) {
         message +=
             " A path with directories is not looked up in SHIPGEOMETRY_ROOT; give a path that"
             " exists or a bare file name.";
+        throw std::runtime_error(message);
+    }
+    // A file that could not be checked may be the database meant, so do not
+    // silently use the installed one instead.
+    if (check.system_error) {
+        message +=
+            " The installed geometry was not searched, since this may be the file meant; fix the"
+            " error or give the full path.";
         throw std::runtime_error(message);
     }
     // An empty value counts as unset: it would make the lookup relative to
@@ -159,12 +176,12 @@ std::filesystem::path resolveGeometryDbPath(const std::filesystem::path& path) {
         throw std::runtime_error(message);
     }
     const auto resolved = std::filesystem::path{root} / "share" / "geometry" / path;
-    const auto why_resolved = whyNotARegularFile(resolved);
-    if (why_resolved.empty()) {
+    const auto resolved_check = whyNotARegularFile(resolved);
+    if (resolved_check.why.empty()) {
         return resolved;
     }
-    message +=
-        " Also tried '" + resolved.string() + "' from SHIPGEOMETRY_ROOT (" + why_resolved + ").";
+    message += " Also tried '" + resolved.string() + "' from SHIPGEOMETRY_ROOT (" +
+               resolved_check.why + ").";
     throw std::runtime_error(message);
 }
 
