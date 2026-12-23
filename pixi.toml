@@ -61,9 +61,6 @@ geomodel = ">=6.30"
 # solver otherwise prefers the qt build (noqt carries a track_feature) and pulls
 # in all of Qt.
 geant4 = { version = "11.5.0.*", build = "noqt*" }
-# Required by GeoModelTools' CMake config (find_dependency via SHiPGeometry);
-# not declared as a run dependency by the shipgeometry package itself.
-nlohmann_json = "*"
 # GeoModelCore's CMake config looks for Eigen3.
 eigen-abi-devel = "*"
 # Only the tests use Catch2, and the package build sets BUILD_TESTING=OFF, so
