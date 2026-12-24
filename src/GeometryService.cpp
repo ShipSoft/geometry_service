@@ -128,11 +128,17 @@ struct FileCheck {
 FileCheck whyNotARegularFile(const std::filesystem::path& path) {
     std::error_code error;
     const auto status = std::filesystem::status(path, error);
+    // Only ENOENT means missing. The standard library also reports ENOTDIR
+    // (a symlink through a regular file) as not found, but that name could
+    // not be checked.
+    if (error) {
+        if (error == std::errc::no_such_file_or_directory) {
+            return {.why = "no such file"};
+        }
+        return {.why = error.message(), .system_error = true};
+    }
     if (status.type() == std::filesystem::file_type::not_found) {
         return {.why = "no such file"};
-    }
-    if (error) {
-        return {.why = error.message(), .system_error = true};
     }
     if (!std::filesystem::is_regular_file(status)) {
         return {.why = "not a regular file"};

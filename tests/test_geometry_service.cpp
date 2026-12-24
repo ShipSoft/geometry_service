@@ -162,3 +162,15 @@ TEST_CASE("ResolveGeometryDbPath.UncheckableBareNameDoesNotFallBack", "[geometry
     CHECK_THROWS_WITH(SHiP::resolveGeometryDbPath("installed.db"),
                       ContainsSubstring("The installed geometry was not searched"));
 }
+
+TEST_CASE("ResolveGeometryDbPath.BareNameThroughAFileDoesNotFallBack", "[geometry_service]") {
+    // A symlink that runs through a regular file fails with ENOTDIR, which
+    // the standard library reports as not found. It is still a name that
+    // could not be checked, so the installed file is not used.
+    const InstalledGeometry installed{"installed.db"};
+    const WorkingDirectory cwd{installed.root()};
+    std::ofstream{installed.root() / "regular_file"} << "not a directory";
+    std::filesystem::create_symlink("regular_file/child", installed.root() / "installed.db");
+    CHECK_THROWS_WITH(SHiP::resolveGeometryDbPath("installed.db"),
+                      ContainsSubstring("The installed geometry was not searched"));
+}
