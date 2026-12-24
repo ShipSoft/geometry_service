@@ -48,12 +48,15 @@ class GeometryService final {
     std::unique_ptr<Impl> m_impl;
 };
 
-/// Path of a GeoModel geometry database. A path that exists is returned as
-/// given. A bare file name that does not exist is looked up in
-/// `$SHIPGEOMETRY_ROOT/share/geometry/`, the flat install layout of the
-/// shipgeometry package. Throws `std::runtime_error` otherwise. That includes
-/// a missing path with directory components: falling back to the installed
-/// geometry for a mistyped path would run the job on the wrong detector.
+/// Path of a GeoModel geometry database. A path that names a regular file is
+/// returned as given. A bare file name that does not exist, or is not a
+/// regular file, is looked up in `$SHIPGEOMETRY_ROOT/share/geometry/`, the
+/// flat install layout of the shipgeometry package. Throws
+/// `std::runtime_error` otherwise. That includes a missing path with
+/// directory components, and a bare name that could not be checked (a
+/// permission error or a symlink loop): falling back to the installed
+/// geometry in either case could run the job on the wrong detector. The
+/// message says why the path failed and which fallback was tried.
 [[nodiscard]] std::filesystem::path resolveGeometryDbPath(const std::filesystem::path& path);
 
 }  // namespace SHiP

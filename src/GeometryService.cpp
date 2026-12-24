@@ -15,6 +15,7 @@
 #include <mutex>
 #include <stdexcept>
 #include <string>
+#include <system_error>
 #include <utility>
 
 namespace SHiP {
@@ -113,23 +114,81 @@ PVConstLink geoModelWorld(const GeometryService& service) {
 // Geometry database lookup
 // ----------------------------------------------------------------------------
 
+namespace {
+
+// Why `path` does not name a regular file (following symlinks): `why` is
+// empty if it does. `system_error` marks a failure to check, such as a
+// permission error or a symlink loop, rather than a missing or non-regular
+// file.
+struct FileCheck {
+    std::string why;
+    bool system_error = false;
+};
+
+FileCheck whyNotARegularFile(const std::filesystem::path& path) {
+    std::error_code error;
+    const auto status = std::filesystem::status(path, error);
+    // Only ENOENT means missing. The standard library also reports ENOTDIR
+    // (a symlink through a regular file) as not found, but that name could
+    // not be checked.
+    if (error) {
+        if (error == std::errc::no_such_file_or_directory) {
+            return {.why = "no such file"};
+        }
+        return {.why = error.message(), .system_error = true};
+    }
+    if (status.type() == std::filesystem::file_type::not_found) {
+        return {.why = "no such file"};
+    }
+    if (!std::filesystem::is_regular_file(status)) {
+        return {.why = "not a regular file"};
+    }
+    return {};
+}
+
+}  // namespace
+
 std::filesystem::path resolveGeometryDbPath(const std::filesystem::path& path) {
-    if (std::filesystem::exists(path)) {
+    if (path.empty()) {
+        throw std::runtime_error("Cannot locate geometry database: the path is empty");
+    }
+    const auto check = whyNotARegularFile(path);
+    if (check.why.empty()) {
         return path;
     }
-    if (!path.empty() && path == path.filename()) {
-        // An empty value counts as unset: it would make the lookup relative to
-        // the working directory.
-        // NOLINTNEXTLINE(concurrency-mt-unsafe): read-only, at configuration time
-        if (const auto* root = std::getenv("SHIPGEOMETRY_ROOT"); root != nullptr && *root != '\0') {
-            auto resolved = std::filesystem::path{root} / "share" / "geometry" / path;
-            if (std::filesystem::exists(resolved)) {
-                return resolved;
-            }
-        }
+    std::string message =
+        "Cannot locate geometry database '" + path.string() + "' (" + check.why + ").";
+    if (path != path.filename()) {
+        message +=
+            " A path with directories is not looked up in SHIPGEOMETRY_ROOT; give a path that"
+            " exists or a bare file name.";
+        throw std::runtime_error(message);
     }
-    throw std::runtime_error("Cannot locate geometry database '" + path.string() +
-                             "'; set SHIPGEOMETRY_ROOT or provide an absolute path");
+    // A file that could not be checked may be the database meant, so do not
+    // silently use the installed one instead.
+    if (check.system_error) {
+        message +=
+            " The installed geometry was not searched, since this may be the file meant; fix the"
+            " error or give the full path.";
+        throw std::runtime_error(message);
+    }
+    // An empty value counts as unset: it would make the lookup relative to
+    // the working directory.
+    // NOLINTNEXTLINE(concurrency-mt-unsafe): read-only, at configuration time
+    const auto* root = std::getenv("SHIPGEOMETRY_ROOT");
+    if (root == nullptr || *root == '\0') {
+        message += std::string{" SHIPGEOMETRY_ROOT is "} + (root == nullptr ? "not set" : "empty") +
+                   ", so the installed geometry was not searched; set it or give the full path.";
+        throw std::runtime_error(message);
+    }
+    const auto resolved = std::filesystem::path{root} / "share" / "geometry" / path;
+    const auto resolved_check = whyNotARegularFile(resolved);
+    if (resolved_check.why.empty()) {
+        return resolved;
+    }
+    message += " Also tried '" + resolved.string() + "' from SHIPGEOMETRY_ROOT (" +
+               resolved_check.why + ").";
+    throw std::runtime_error(message);
 }
 
 }  // namespace SHiP
